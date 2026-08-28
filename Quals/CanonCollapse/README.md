@@ -19,6 +19,6 @@ The final flag is one GCW{...} token assembled from the pieces you recover.
 
 Artifact:
 
-'''text
+```text
 res.bmp
-'''
+```
