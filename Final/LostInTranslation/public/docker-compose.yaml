@@ -1,0 +1,23 @@
+services:
+  lost-in-translation:
+    build: .
+    container_name: lost-in-translation
+
+    ports:
+      - "1644:1644"
+
+    restart: unless-stopped
+
+    read_only: true
+
+    tmpfs:
+      - /tmp
+
+    mem_limit: 128m
+    pids_limit: 64
+
+    security_opt:
+      - no-new-privileges:true
+
+    cap_drop:
+      - ALL
