@@ -203,7 +203,7 @@ and open the printed file in a browser.
 
 ```bash
 PREVIEW=$(mktemp --suffix=.html)
-python3 -m markdown -x meta -x fenced_code < solve.md > "$PREVIEW"
+python3 -m markdown -x meta -x fenced_code < writeup.md > "$PREVIEW"
 printf '%s\n' "$PREVIEW"
 ```
 
